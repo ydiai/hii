@@ -1,0 +1,8 @@
+{
+  "note": "EXAMPLE limits for demonstration only. Not taken from PCI-SIG or any product spec.",
+  "terms": {
+    "SDD21": {"type": "min", "points": [[0.05, -2.0], [16.0, -16.0]]},
+    "SDD11": {"type": "max", "points": [[0.05, -10.0], [8.0, -10.0], [16.0, -8.0]]},
+    "SCD21": {"type": "max", "points": [[0.05, -18.0], [16.0, -18.0]]}
+  }
+}
